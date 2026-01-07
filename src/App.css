@@ -36,3 +36,29 @@
     transform: rotate(360deg);
   }
 }
+/* .abc{
+  background-color: #61dafb;
+  
+}
+.cba{
+  background-color: blue;
+}
+.dee{
+  background-color: palevioletred;
+}
+.yee{
+  background-color: yellowgreen;
+}
+.hmm{
+  background-color: aquamarine;
+} */
+.plus{
+  background-color: #82e2fd;
+  border-radius: 30px;
+  cursor: pointer;
+}
+.minus{
+  background-color: pink;
+  border-radius: 30px;
+  cursor: pointer;
+}
